@@ -17,6 +17,7 @@ To fully optimize the ncpc DM on camsci1, a good template is:
 ```
 dm_eye_doctor 7624 ncpcModes camsci1 5 2...35 0.1
 ```
+Note that a 5-pixel core radius is generally a good choice on the science cameras.
 
 When you're happy with the results, you can update the flat file and clear the optimization DM channel:
 ```
