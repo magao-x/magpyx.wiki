@@ -30,16 +30,16 @@ dm_eye_doctor_update_flat [dm: woofer, ncpc, or tweeter]
 
 If the wavefront is in sorry shape, you'll probably want to do the optimization in 3 steps:
 
-Step 1: dial in defocus by hand. Don't worry about getting it perfect—just get it close. You could also optimize defocus by itself if you want:
+**Step 1**: dial in defocus by hand. Don't worry about getting it perfect—just get it close. You could also optimize defocus by itself if you want:
 ```
 dm_eye_doctor 7626 wooferModes camtip 10 2 1.0
 ```
 
-Step 2: optimize low order modes over a large range of amplitudes. Example:
+**Step 2**: optimize low order modes over a large range of amplitudes. Example:
 ```
 dm_eye_doctor 7626 wooferModes camtip 10 2...10 0.5
 ```
-Step 3: optimize all modes over a smaller range. Example:
+**Step 3**: optimize all modes over a smaller range. Example:
 ```
 dm_eye_doctor 7626 wooferModes camtip 10 2...35 0.05
 ```
