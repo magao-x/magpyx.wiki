@@ -26,7 +26,7 @@ dm_eye_doctor_update_flat [dm: woofer, ncpc, or tweeter]
 
 **NB: The update flat command must be run on the computer where the DM shared memory image and calibration files live.** For the woofer and tweeter, this is the RTC. For the NCPC, this is the ICC.
 
-# Good Practice
+# Best Practice
 
 If the wavefront is in sorry shape, you'll probably want to do the optimization in 3 steps:
 
