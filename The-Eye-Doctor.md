@@ -44,6 +44,13 @@ dm_eye_doctor 7626 wooferModes camtip 10 2...10 0.5
 dm_eye_doctor 7626 wooferModes camtip 10 2...35 0.05
 ```
 
+And for the NCPC DM, this sequence of commands:
+```
+dm_eye_doctor 7624 ncpcModes camsci2 5 2 1.0
+dm_eye_doctor 7624 ncpcModes camsci2 5 2...10 0.5
+dm_eye_doctor 7624 ncpcModes camsci2 5 2...35 0.05
+```
+
 # Options
 
 ## Mode selection
